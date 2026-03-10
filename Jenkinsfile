@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/username/repository.git'
+                git 'https://github.com/kowsalya21-cse/gradleproject.git'
             }
         }
 
